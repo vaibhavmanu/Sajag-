@@ -117,6 +117,6 @@ Ensure `GEMINI_API_KEY` is stored in Google Cloud Secret Manager (or configured 
 
 ## Disclaimer
 
-All customer profiles, Google accounts, phone numbers, linked bank names, masked account numbers, Bank Officer rosters, Maker-Checker IDs, Bank CRM references, and 1930 sandbox acknowledgements in this repository are **completely fictional** and created solely for demonstration and testing purposes.
+All customer profiles, Google accounts, phone numbers, linked bank names, masked account numbers, Bank Officer rosters, Bank CRM references, and 1930 acknowledgement Numbers in this repository are **completely fictional** and created solely for demonstration and testing purposes.
 
 
