@@ -111,7 +111,7 @@ Ensure `GEMINI_API_KEY` is stored in Google Cloud Secret Manager (or configured 
 ## Links
 
 - **Live app:** [https://sajag-studio.ai.studio]
-- **Demo video:** [Demo video]
+- **Demo video:** [https://www.youtube.com/watch?v=oap-01X4kjo]
 
 ---
 
